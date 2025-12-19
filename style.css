@@ -1,0 +1,353 @@
+:root {
+    --clr-body: #f7f3f0;
+    --clr-yellow: #fac947;
+    --clr-blue: #93acec;
+    --clr-green: #47daca;
+    --clr-reddish: #f173a3;
+    --clr-pink: #fd8ae5;
+    --clr-black: #050505;
+    --clr-black-light: rgb(5, 5, 5, 0.5);
+
+    --box-shadow-primary: 1px 1px 0px rgba(0, 0, 0, 1);
+    --border-primary: 2px solid var(--clr-black);
+    --body-padding: 0px clamp(1em, 1%, 5em);
+    --nav-top-margin: clamp(10px, 2vh, 20px);
+    --nav-max-width: 1280px;
+    --nav-min-width: 350px;
+    --font: Outfit;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* *{
+    border: 1px solid red;
+} */
+body {
+    background-color: var(--clr-body);
+    font-family: Outfit;
+    min-height: 100vh;
+}
+
+/* INDUSTRY STANDARD CONTAINER */
+.container {
+    max-width: var(--nav-max-width);
+    margin-inline: auto;
+    padding: var(--body-padding);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--nav-top-margin);
+    min-width: var(--nav-min-width);
+    margin-bottom: clamp(12px, 2vh, 32px);
+}
+
+/* LOGO + BRAND */
+.logo-brand {
+    display: flex;
+    gap: 0.5em;
+}
+
+.logo img {
+    height: 25px;
+    width: auto;
+}
+
+.brand a {
+    font-family: var(--font);
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--clr-black);
+    font-size: x-large;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 0.5em;
+    align-items: center;
+    border-radius: 9999px;
+    border: 2px solid var(--clr-black);
+    padding: 5px;
+    font-family: var(--font);
+    padding-right: 1em;
+    box-shadow: 0px 1px 0px rgba(0, 0, 0, 1);
+}
+
+.nav-items a {
+    text-decoration: none;
+    color: var(--clr-black);
+}
+
+.nav-study-yellow {
+    background-color: var(--clr-yellow);
+    padding: 8px 14px;
+    border-radius: 9999px;
+    border: 2px solid var(--clr-black);
+}
+
+.nav-study-yellow:hover {
+    background-color: hsl(44, 95%, 50%);
+}
+
+.card-separator {
+
+    border: 0;
+    border-top: 2px solid #000000;
+    /* Your line color */
+    opacity: 0.7;
+    /* 2. The Magic: Pull the line out to the edges */
+    /* Replace '20px' with WHATEVER your parent container's padding is */
+    margin-left: -1em;
+    margin-right: -1em;
+
+    /* 3. Ensure it doesn't break layout */
+    display: block;
+    width: auto;
+    /* Important: Do not set width to 100% */
+}
+
+.card-wrapper {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 1em;
+    margin-bottom: 2em;
+}
+
+.card-section {
+    padding: 1em;
+    border-radius: 12px;
+    border: 2px solid var(--clr-black);
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 1);
+    overflow: hidden;
+}
+
+.card-section-head {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 1em;
+    align-items: center;
+}
+
+#categories {
+    font-family: Outfit;
+    font-weight: 500;
+    background-color: transparent;
+    border: var(--border-primary);
+    padding: 0.5em;
+    border-radius: 999px;
+    opacity: 0.7;
+}
+
+.hide-mastered {
+    margin-right: auto;
+
+}
+
+.shuffle-button button {
+    opacity: 0.7;
+    font-family: Outfit;
+    font-weight: 500;
+    background-color: transparent;
+    border: var(--border-primary);
+    padding: 0.5em 1em;
+    border-radius: 999px;
+}
+
+.actual-card {
+    margin: 1em 0px;
+    min-height: 26em;
+    overflow-y: auto;
+    margin-inline: auto;
+    background-color: var(--clr-pink);
+    border: 2px solid var(--clr-black);
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 1);
+    justify-content: space-between;
+
+}
+
+.card-subject {
+    justify-self: flex-start;
+    margin-top: 2em;
+    font-weight: 500;
+    background-color: white;
+    padding: 0.5em 1em;
+    border: var(--border-primary);
+    border-radius: 9999px;
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 1);
+    margin-inline: auto;
+}
+
+.card-question h1 {
+    font-weight: 600;
+}
+
+.card-question p {
+    margin-top: 1em;
+    color: var(--clr-black-light);
+}
+
+.progress-bar {
+    justify-self: flex-end;
+    margin-bottom: 2em;
+}
+
+progress.file {
+    accent-color: rgba(0, 0, 0, 0.8);
+    margin-right: 0.5em;
+}
+
+.card-section-button {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    margin-bottom: 1em;
+}
+
+.card-section-button button {
+    font-family: Outfit;
+    font-weight: 450;
+    font-size: large;
+    padding: 0.5em 1em;
+    border-radius: 9999px;
+    border: var(--border-primary);
+    box-shadow: 1px 1px 0px rgba(0, 0, 0, 1);
+}
+
+.card-section-button button:first-of-type {
+    background-color: var(--clr-yellow);
+}
+
+.card-section-button button:first-of-type:hover {
+    background-color: hsl(44, 95%, 50%);
+}
+
+.card-section-footer {
+    justify-items: center;
+    align-items: center;
+    margin-top: 1em;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-section-footer button {
+    padding: 0.6em 1.2em;
+    border: var(--border-primary);
+    border-radius: 9999px;
+    background-color: transparent;
+}
+
+/* Statistics Card */
+.statistics {
+    border: var(--border-primary);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-primary);
+    padding: 1em;
+}
+
+.statistics h1 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--clr-black);
+    max-width: 100%;
+    margin-bottom: 01em;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1em;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    border: var(--border-primary);
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-primary);
+    overflow: hidden;
+}
+
+.card-numbers {
+    font-size: xx-large;
+    font-weight: 800;
+    margin-top: 0.5em;
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+}
+
+/* =========================================
+   TABLET LAYOUT (The 2x2 Grid Strategy)
+   Triggered when screen is narrower than 1024px
+   ========================================= */
+@media (max-width: 1024px) {
+
+    /* 1. Stack the Main Card on top of Statistics */
+    .card-wrapper {
+        grid-template-columns: 1fr;
+        /* Single column layout */
+        gap: 2em;
+    }
+
+    /* 2. Unlock the height of the Statistics container */
+    /* It's no longer side-by-side, so it doesn't need to match the Main Card height */
+    .statistics {
+        height: auto;
+        overflow: visible;
+        /* Remove scrollbars if you had them */
+    }
+
+    /* 3. Create the 2x2 Grid for the stats cards */
+    .card-list {
+        display: grid;
+        /* Force exactly 2 columns. 
+           With 4 items total, this creates a perfect 2x2 grid. */
+        grid-template-columns: 1fr 1fr;
+        gap: 1em;
+    }
+}
+
+/* =========================================
+   MOBILE LAYOUT (The Vertical Stack Strategy)
+   Triggered when screen is narrower than 600px
+   ========================================= */
+@media (max-width: 600px) {
+
+    /* 1. Return the stats to a vertical stack (1 column) */
+    .card-list {
+        grid-template-columns: 1fr;
+    }
+
+    /* Optional: On very small screens, you might want to 
+       reduce the padding inside the main wrapper */
+    .card-wrapper {
+        margin-bottom: 1em;
+    }
+
+    .navbar {
+        min-width: unset;
+    }
+
+}
